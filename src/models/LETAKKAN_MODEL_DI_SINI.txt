@@ -1,0 +1,17 @@
+Letakkan file model hasil training (dari Colab) di folder INI (src/models/):
+
+1. citra_resnet101.keras
+   -> dari notebook Tugas 1 (gambar). Jalankan: model.save("citra_resnet101.keras")
+
+2. bert_sentiment/   (sebuah FOLDER)
+   -> dari notebook Tugas 2 (teks). Isi: config.json, model.safetensors,
+      tokenizer_config.json, vocab.txt, dll (hasil save_pretrained + konversi PyTorch)
+
+3. Empat file berikut dari notebook Tugas 3 (TabNet):
+   - tabular_tabnet.zip
+   - tab_scaler.pkl
+   - tab_encoders.pkl
+   - tab_meta.json
+
+Tanpa file-file ini, halaman yang bersangkutan hanya menampilkan peringatan
+(aplikasi tidak error), tetapi tidak bisa melakukan prediksi.
